@@ -1,0 +1,57 @@
+window.NAMGURI_GAMES = [
+  {
+    "id": "secret-date",
+    "title": "몰래 데이트",
+    "category": "눈치 게임",
+    "emoji": "💗",
+    "color": "#ef9ba8",
+    "description": "눈치껏 손을 잡고, 들키기 전에 놓으세요.",
+    "controls": "화면을 누르고 있으면 손을 잡습니다. 누가 돌아보기 전에 손을 떼세요.",
+    "url": "games/secret-date/index.html",
+    "image": ""
+  },
+  {
+    "id": "sleep-hunter",
+    "title": "졸음 사냥꾼",
+    "category": "순발력",
+    "emoji": "💤",
+    "color": "#ffd577",
+    "description": "60초의 수업! 조는 학생을 찾아 깨워 주세요.",
+    "controls": "조는 학생을 클릭하거나 터치하세요. 필기하는 학생과 총장님을 주의하세요.",
+    "url": "games/sleep-hunter/index.html",
+    "image": ""
+  },
+  {
+    "id": "white-cell-2",
+    "title": "백혈구 서바이벌 2",
+    "category": "서바이벌",
+    "emoji": "🦠",
+    "color": "#b7d5bd",
+    "description": "면역세포를 키워 몰려오는 세균과 바이러스를 막으세요.",
+    "controls": "시작 화면에서 세포와 장소를 선택하세요. 이동하며 자동 공격으로 살아남고 능력을 강화하세요.",
+    "url": "games/white-cell-2/index.html",
+    "image": ""
+  },
+  {
+    "id": "crocodile-teeth",
+    "title": "콱! 악어 이빨",
+    "category": "복불복",
+    "emoji": "🐊",
+    "color": "#8fd6c2",
+    "description": "이빨을 하나씩 콕! 함정을 피하는 아슬아슬한 복불복 게임.",
+    "controls": "혼자 하기·같이 하기·생존전 중 모드를 고른 뒤 이빨을 클릭하거나 터치하세요. 특수 이빨과 캐릭터의 속임수를 주의하세요.",
+    "url": "games/crocodile-teeth/index.html",
+    "image": ""
+  },
+  {
+    "id": "party-arcade",
+    "title": "술자리 오락실",
+    "category": "파티 게임",
+    "emoji": "🎉",
+    "color": "#ffb080",
+    "description": "악어·폭탄·손가락 룰렛·벌칙 뽑기! 휴대폰 한 대로 함께 즐겨요.",
+    "controls": "원하는 게임을 선택하고 화면 안내를 따라 주세요. 손가락 룰렛은 여러 손가락을 동시에 올릴 수 있는 터치 화면에서 이용하세요.",
+    "url": "games/party-arcade/index.html",
+    "image": ""
+  }
+];
