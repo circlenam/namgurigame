@@ -11,6 +11,17 @@ window.NAMGURI_GAMES = [
     "image": "images/songdo-flight.jpg"
   },
   {
+    "id": "namguri-baedal",
+    "title": "남구리 배달왕",
+    "category": "배달·운전",
+    "emoji": "🛵",
+    "color": "#ff8a5c",
+    "description": "저녁 6시부터 9시까지 송도 배달! 국물은 쏟지 말고, 번개 토끼에게 주문을 뺏기지 마세요.",
+    "controls": "화면을 좌우로 끌면 오토바이가 돕니다. 달리기는 저절로 하고 브레이크로 멈춥니다. 주황 고리에서 음식을 받고 초록 고리에 배달하세요. PC는 방향키와 스페이스를 씁니다. 자세한 안내는 게임 안 하는 법을 확인하세요.",
+    "url": "games/namguri-baedal/index.html",
+    "image": "images/namguri-baedal.jpg"
+  },
+  {
     "id": "secret-date",
     "title": "몰래 데이트",
     "category": "눈치 게임",
