@@ -22,6 +22,17 @@
     "image": "images/namguri-baedal.jpg"
   },
   {
+    "id": "white-cell-3",
+    "title": "백혈구 서바이벌 3",
+    "category": "서바이벌",
+    "emoji": "🧬",
+    "color": "#c9a6e8",
+    "description": "세포 둘이 교대하며 싸우는 3탄! 심장, 간, 뇌를 지키고 암세포 대왕을 물리치세요.",
+    "controls": "화면을 누른 채 끌면 움직이고 공격은 자동입니다. 오른쪽 동료 얼굴을 누르면 교대, 궁극기가 차면 아래 버튼을 누르세요. PC는 방향키로 이동, E로 교대, 스페이스로 궁극기입니다. 많이 쓴 무기에는 적이 내성을 얻으니 파란 내성 대장을 잡아 푸세요.",
+    "url": "games/white-cell-3/index.html",
+    "image": "images/white-cell-3.jpg"
+  },
+  {
     "id": "secret-date",
     "title": "몰래 데이트",
     "category": "눈치 게임",
