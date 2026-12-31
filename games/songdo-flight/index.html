@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><title>송도 저공비행</title>
 <meta name="claude:search" content="송도 저공비행은 남구리가 모는 수상비행기로 노을 진 송도 센트럴파크 물길과 인천대교 사이를 아슬아슬하게 나는 한국어 3D 비행 웹 게임이다. 낮고 가까울수록 점수와 배수가 오르고, 90초 동안 해가 지며 도시에 불이 켜진다. 트라이볼, G타워, 비행기 게임, 인천.">
+<meta name="description" content="비행기 타고 우리 집 찾아가 보세요. 설치 없이 바로 날아갑니다.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="남구리 오락실"><meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="송도 저공비행"><meta property="og:description" content="비행기 타고 우리 집 찾아가 보세요. 설치 없이 바로 날아갑니다.">
+<meta property="og:url" content="https://circlenam.github.io/namgurigame/games/songdo-flight/index.html">
+<meta property="og:image" content="https://circlenam.github.io/namgurigame/images/songdo-flight-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Do+Hyeon&display=swap">
 <style>
@@ -490,7 +496,7 @@ const hmO=()=>hm;let hm=null,hmF=0,arr=0,wrT=0,fsc=0;const HB='https://circlenam
 const roofs=()=>{let m=null,v=0;for(const b of BLD){if(b.ap===undefined||APT[b.ap][0]!==hm.n)continue;const d=hyp(b.x-hm.x,b.z-hm.z),k=b.h-d*.15;if(k>v){v=k;m=b}}return m?[m.x,m.h+2,m.z]:[hm.x,surf(hm.x,hm.z),hm.z]};
 function setHome(q,f){hm=q;hmF=f?1:0;const p=roofs();hmP=p;hmM.position.set(p[0],p[1]+13,p[2])}
 function flyHome(q,f){travel();setHome(q,f);if(!f){sv.home=q.n;store()}dest='home';arr=0;let bx=0,bz=1,bd=-1;for(let i=0;i<10;i++){const a=(i%2?1:-1)*Math.ceil(i/2)*.4,x=q.x+Math.sin(a)*560,z=q.z+Math.cos(a)*560;let c=land(x,z)?0:.5;for(let k=140;k<560;k+=40)if(surf(q.x+Math.sin(a)*k,q.z+Math.cos(a)*k)>q.y+26)c-=1;if(c>bd||i===0){bd=c;bx=Math.sin(a);bz=Math.cos(a)}}G.x=q.x+bx*560;G.z=q.z+bz*560;G.y=Math.max(q.y+52,surf(G.x,G.z)+30,70);G.yaw=Math.atan2(bx,bz);G.pit=G.rol=0;camP.set(1e6,0,0);$('ha').hidden=true;say(q.n,f?'친구네로 놀러 갑니다!':q.sc?'우리 학교로 출발!':'우리 집으로 출발!',2.600)}
-const NYA=[1560,58,-5250];const nyL=()=>HB.replace(/\?.*/,'?ny=1');
+const NYA=[1560,58,-5250];const nyL=()=>HB.replace(/index\.html\?.*/,'newyear.html');
 function flyNY(){travel();hm=null;ny=1;nyT=0;G.x=NYA[0];G.y=NYA[1];G.z=NYA[2];G.yaw=2.785;G.pit=G.rol=0;camP.set(1e6,0,0);$('ha').hidden=true;say(NYY+' 새해 첫 비행','곧 해가 떠오릅니다',3.2)}
 function sunup(){ny=2;const b=[[1,.82,.25],[1,.42,.3],[1,.65,.3],[1,1,.95],[1,.6,.7]];for(let i=0;i<7;i++)setTimeout(()=>mode==='play'&&boom({x:G.x-Math.sin(G.yaw)*rnd(70,150)+rnd(-55,55),y:G.y+rnd(18,55),z:G.z-Math.cos(G.yaw)*rnd(70,150)+rnd(-30,30)},38,b),i*330);beep(131,2.8,'sine',0,.2);beep(196,2.4,'sine',0,.1);[523,659,784,1047,1319,1568].forEach((f,i)=>setTimeout(()=>beep(f,.4,'triangle',0,.12),300+i*130));vib([40,60,40,60,90]);say('새해 복 많이 받으세요!',NYY+'년 첫 해가 떠올랐습니다',3.4);$('ha').firstChild.textContent=NYY+' 새해 첫 해돋이';$('h2').textContent='새해 인사 보내기';setTimeout(()=>{if(ny===2&&mode==='play'){arr=1;$('ha').hidden=false}},3500);setTimeout(()=>{if(ny===2&&mode==='play'&&!hm){arr=0;$('ha').hidden=true}},16000)}
 $('nb').hidden=!NYS;$('nb').textContent=NYY+' 새해 해돋이 비행';$('nb').onclick=flyNY;
