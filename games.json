@@ -53,5 +53,16 @@
     "controls": "원하는 게임을 선택하고 화면 안내를 따라 주세요. 손가락 룰렛은 여러 손가락을 동시에 올릴 수 있는 터치 화면에서 이용하세요.",
     "url": "games/party-arcade/index.html",
     "image": ""
+  },
+  {
+    "id": "songdo-flight",
+    "title": "송도 저공비행",
+    "category": "비행·탐험",
+    "emoji": "✈️",
+    "color": "#f2a879",
+    "description": "남구리와 송도 하늘로! 명소 여행, 택배 배달, 90초 비행 도전을 즐겨요.",
+    "controls": "화면을 드래그해 조종하고 손을 떼면 수평으로 돌아옵니다. PC는 방향키 또는 마우스, 스페이스로 가속, 엔터로 투하합니다. 여행·택배·90초 도전의 자세한 안내는 게임 안 조종법을 확인하세요.",
+    "url": "games/songdo-flight/index.html",
+    "image": ""
   }
 ]
