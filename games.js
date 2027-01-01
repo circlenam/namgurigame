@@ -11,6 +11,17 @@ window.NAMGURI_GAMES = [
     "image": "images/songdo-flight.jpg"
   },
   {
+    "id": "singapore-flight",
+    "title": "싱가포르 저공비행",
+    "category": "비행·탐험",
+    "emoji": "🌴",
+    "color": "#f0a86a",
+    "description": "선글라스 낀 남구리와 마리나베이로! 명소 45곳 여행, 칠리크랩 배달, 90초 도전을 즐겨요.",
+    "controls": "화면을 드래그해 조종하고 손을 떼면 수평으로 돌아옵니다. PC는 방향키 또는 마우스, 스페이스로 가속, 엔터로 투하합니다. 여행·택배·90초 도전의 자세한 안내는 게임 안 조종법을 확인하세요.",
+    "url": "games/singapore-flight/index.html",
+    "image": "images/singapore-flight.jpg"
+  },
+  {
     "id": "namguri-baedal",
     "title": "남구리 배달왕",
     "category": "배달·운전",
