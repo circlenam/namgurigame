@@ -1,5 +1,16 @@
 [
   {
+    "id": "namguri-songdo-tour",
+    "title": "남구리 송도투어",
+    "category": "비행·탐험",
+    "emoji": "🛵",
+    "color": "#f3c98b",
+    "description": "스쿠터 타고 송도 동네 한 바퀴! 해돋이로, 센트럴파크, 트리플스트리트를 낮, 노을, 밤으로 달려요.",
+    "controls": "켜 두면 남구리가 알아서 달립니다. 화면을 누르고 밀면 직접 운전합니다. 위로 밀면 출발, 옆으로 밀면 방향입니다. PC는 방향키를 씁니다. 왼쪽 위 동네 이름을 누르면 다른 동네로 갑니다.",
+    "url": "games/namguri-songdo-tour/index.html",
+    "image": "images/namguri-songdo-tour.jpg"
+  },
+  {
     "id": "songdo-flight",
     "title": "송도 저공비행",
     "category": "비행·탐험",
