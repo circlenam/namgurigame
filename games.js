@@ -22,6 +22,17 @@ window.NAMGURI_GAMES = [
     "image": "images/singapore-flight.jpg"
   },
   {
+    "id": "city-dash",
+    "title": "도심 질주",
+    "category": "질주·추격",
+    "emoji": "🏍️",
+    "color": "#f08a5d",
+    "description": "복잡한 도심을 전속력으로! 달아나는 빨간 차를 잡고, 혈액 샘플을 옮기고, 내 최고 기록 유령과 겨뤄 보세요.",
+    "controls": "화면을 누른 채 좌우로 밀면 방향이 바뀌고, 달리기는 저절로 합니다. 오른쪽 버튼으로 브레이크와 부스트를 쓰고, 브레이크를 누른 채 크게 밀면 드리프트합니다. PC는 방향키, 아래 방향키로 브레이크, 스페이스로 부스트입니다.",
+    "url": "games/city-dash/index.html",
+    "image": "images/city-dash.jpg"
+  },
+  {
     "id": "namguri-baedal",
     "title": "남구리 배달왕",
     "category": "배달·운전",
