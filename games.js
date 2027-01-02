@@ -22,6 +22,17 @@ window.NAMGURI_GAMES = [
     "image": "images/singapore-flight.jpg"
   },
   {
+    "id": "grandcanyon-flight",
+    "title": "그랜드캐니언 저공비행",
+    "category": "비행·탐험",
+    "emoji": "🏜️",
+    "color": "#d9774a",
+    "description": "붉은 협곡 사이를 아슬아슬하게! 명소 31곳 여행, 래프팅 보트 배달, 90초 도전을 즐겨요.",
+    "controls": "화면을 드래그해 조종하고 손을 떼면 수평으로 돌아옵니다. PC는 방향키 또는 마우스, 스페이스로 가속, 엔터로 투하합니다. 여행·택배·90초 도전의 자세한 안내는 게임 안 조종법을 확인하세요.",
+    "url": "games/grandcanyon-flight/index.html",
+    "image": "images/grandcanyon-flight.jpg"
+  },
+  {
     "id": "city-dash",
     "title": "도심 질주",
     "category": "질주·추격",
